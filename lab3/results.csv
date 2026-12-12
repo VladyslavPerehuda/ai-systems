@@ -1,0 +1,6 @@
+model,val_loss,accuracy,f1,params_m,time_s
+minigpt_v1,5.1956,,,,
+minigpt_v2,5.0611,,,,
+minigpt_v3,5.1144,,,,
+cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual,,0.95,0.9474,278.0,0.238
+lxyuan/distilbert-base-multilingual-cased-sentiments-student,,0.8,0.75,135.3,0.116
