@@ -42,7 +42,7 @@ with open(out_file, "w", encoding="utf-8") as out:
             cards = json.loads(text)["cards"]
             for card in cards:
                 out.write(f"- {card['q']} -> {card['a']}\n")
-        except (json.JSONDecodeError, KeyError, TypeError):
+        except Exception:
             out.write("Некоректний JSON:\n\n" + text + "\n")
         out.write(f"\n{seconds:.1f} с, {response.usage.completion_tokens} токенів\n\n")
         print(i, f"{seconds:.1f} с")
