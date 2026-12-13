@@ -1,0 +1,5 @@
+date,file,mode,device,audio_s,notes,load_s,separate_s,transcribe_s,total_s
+2026-12-12T23:41:09,fur-elise-gao.mp3,solo,cuda,176.6,1050,6.9,0.0,26.8,33.8
+2026-12-12T23:41:45,chopin-prelude-e-minor-porticodoro.mp3,solo,cuda,126.0,599,3.8,0.0,16.9,20.7
+2026-12-12T23:42:21,bach-prelude-c-ishizaka.mp3,solo,cuda,163.0,549,2.8,0.0,20.4,23.3
+2026-12-12T23:44:00,chopin-prelude-a-major-elduendesuarez.mp3,solo,cpu,45.1,163,4.6,0.0,76.0,80.5

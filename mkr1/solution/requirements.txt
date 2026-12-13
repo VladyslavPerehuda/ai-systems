@@ -1,0 +1,7 @@
+moduleconf==0.1.4
+pretty_midi==0.2.11.post0
+mir_eval==0.8.2
+soundfile==0.14.0
+soxr==1.2.0
+numpy==2.5.5
+scipy==1.18.1

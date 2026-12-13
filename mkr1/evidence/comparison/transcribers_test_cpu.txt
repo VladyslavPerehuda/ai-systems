@@ -1,0 +1,28 @@
+﻿
+ RUN  v5.0.1 D:/piano-app/apps/web
+
+stdout | tests/transcribers.test.ts > transcription models on the catalogue's pianist recordings > onset F1 and onset+offset F1 per recording and overall
+Recording                                    model onset F1 / onset+offset F1
+bach-musette-in-d-elduendesuarez             basicpitch  35.6% /  18.5%   bytedance  39.9% /  11.9%   transkun  43.2% /   9.1%
+bach-prelude-c-ishizaka                      basicpitch  72.5% /  13.7%   bytedance  97.6% /  33.2%   transkun  97.8% /  38.3%
+brahms-intermezzo-op118-2-elduendesuarez     basicpitch  57.9% /  26.3%   bytedance  71.9% /  20.3%   transkun  76.0% /  18.2%
+chopin-etude-tristesse-edward-neeman         basicpitch  53.7% /  25.5%   bytedance  69.7% /  17.4%   transkun  72.9% /  20.1%
+chopin-fantaisie-impromptu-dario-fernandez-t basicpitch  35.5% /   7.6%   bytedance  45.3% /   2.2%   transkun  47.3% /   6.3%
+chopin-grande-valse-brillante-olga-gurevich  basicpitch  38.8% /  14.7%   bytedance  47.6% /  11.3%   transkun  51.5% /  12.3%
+chopin-minute-waltz-olga-gurevich            basicpitch  45.0% /  14.9%   bytedance  64.6% /  20.9%   transkun  67.6% /  23.7%
+chopin-prelude-a-major-elduendesuarez        basicpitch  58.9% /  38.8%   bytedance  70.4% /  41.6%   transkun  81.2% /  45.5%
+chopin-prelude-e-minor-porticodoro           basicpitch  79.6% /  59.1%   bytedance  90.2% /  69.0%   transkun  94.1% /  79.6%
+chopin-waltz-a-minor-aya-higuchi             basicpitch  43.9% /  16.8%   bytedance  54.0% /  17.3%   transkun  57.5% /  19.0%
+chopin-waltz-b-minor-olga-gurevich           basicpitch  41.3% /  15.6%   bytedance  49.9% /  12.8%   transkun  51.0% /  13.1%
+fur-elise-gao                                basicpitch  73.3% /  32.6%   bytedance  85.8% /  31.2%   transkun  88.8% /  34.2%
+basicpitch: onset F1 48.0% (found 48.8% of the score's notes, 47.1% of its notes right), onset+offset F1 19.2%, 0.05 s per second of audio
+bytedance: onset F1 58.6% (found 60.8% of the score's notes, 56.6% of its notes right), onset+offset F1 16.4%, 1.00 s per second of audio
+transkun: onset F1 61.8% (found 61.8% of the score's notes, 61.9% of its notes right), onset+offset F1 18.5%, 0.51 s per second of audio
+
+ ✓ |engine| tests/transcribers.test.ts > transcription models on the catalogue's pianist recordings > onset F1 and onset+offset F1 per recording and overall 678ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  23:39:23
+   Duration  3.79s (tests 68%, transform 25%, import 3%, worker 3%)
+

@@ -1,0 +1,42 @@
+﻿basicpitch
+  bach-musette-in-d-elduendesuarez               found 0.929  right 0.773
+  bach-prelude-c-ishizaka                        found 0.996  right 0.598
+  brahms-intermezzo-op118-2-elduendesuarez       found 0.989  right 0.674
+  chopin-etude-tristesse-edward-neeman           found 0.927  right 0.813
+  chopin-fantaisie-impromptu-dario-fernandez-tor found 0.827  right 0.824
+  chopin-grande-valse-brillante-olga-gurevich    found 0.728  right 0.917
+  chopin-minute-waltz-olga-gurevich              found 0.632  right 0.916
+  chopin-prelude-a-major-elduendesuarez          found 0.982  right 0.635
+  chopin-prelude-e-minor-porticodoro             found 0.972  right 0.826
+  chopin-waltz-a-minor-aya-higuchi               found 0.967  right 0.757
+  chopin-waltz-b-minor-olga-gurevich             found 0.795  right 0.893
+  fur-elise-gao                                  found 0.960  right 0.766
+  total: found 0.838 of the score's keys, 0.808 of the model's keys are right
+bytedance
+  bach-musette-in-d-elduendesuarez               found 0.988  right 0.784
+  bach-prelude-c-ishizaka                        found 1.000  right 0.982
+  brahms-intermezzo-op118-2-elduendesuarez       found 0.941  right 0.939
+  chopin-etude-tristesse-edward-neeman           found 0.988  right 0.942
+  chopin-fantaisie-impromptu-dario-fernandez-tor found 0.923  right 0.903
+  chopin-grande-valse-brillante-olga-gurevich    found 0.991  right 0.879
+  chopin-minute-waltz-olga-gurevich              found 0.984  right 0.897
+  chopin-prelude-a-major-elduendesuarez          found 0.893  right 0.867
+  chopin-prelude-e-minor-porticodoro             found 0.990  right 0.918
+  chopin-waltz-a-minor-aya-higuchi               found 0.996  right 0.887
+  chopin-waltz-b-minor-olga-gurevich             found 0.982  right 0.952
+  fur-elise-gao                                  found 0.989  right 0.860
+  total: found 0.972 of the score's keys, 0.904 of the model's keys are right
+transkun
+  bach-musette-in-d-elduendesuarez               found 1.000  right 0.866
+  bach-prelude-c-ishizaka                        found 1.000  right 0.989
+  brahms-intermezzo-op118-2-elduendesuarez       found 0.961  right 0.998
+  chopin-etude-tristesse-edward-neeman           found 0.985  right 0.987
+  chopin-fantaisie-impromptu-dario-fernandez-tor found 0.900  right 0.973
+  chopin-grande-valse-brillante-olga-gurevich    found 0.994  right 0.989
+  chopin-minute-waltz-olga-gurevich              found 0.998  right 0.965
+  chopin-prelude-a-major-elduendesuarez          found 0.958  right 0.994
+  chopin-prelude-e-minor-porticodoro             found 0.993  right 0.990
+  chopin-waltz-a-minor-aya-higuchi               found 0.996  right 0.965
+  chopin-waltz-b-minor-olga-gurevich             found 0.988  right 0.986
+  fur-elise-gao                                  found 0.988  right 0.894
+  total: found 0.973 of the score's keys, 0.975 of the model's keys are right

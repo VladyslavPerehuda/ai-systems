@@ -1,0 +1,17 @@
+﻿recording                                      alignment           transkun-cuda          bytedance-cuda
+                                                               F1@50ms  F1@100ms       F1@50ms  F1@100ms
+bach-musette-in-d-elduendesuarez               automatic          0.432    0.714          0.399    0.657
+bach-prelude-c-ishizaka                        automatic          0.978    0.993          0.976    0.989
+brahms-intermezzo-op118-2-elduendesuarez       automatic          0.760    0.925          0.719    0.877
+chopin-etude-tristesse-edward-neeman           automatic          0.730    0.848          0.697    0.818
+chopin-fantaisie-impromptu-dario-fernandez-tor automatic          0.473    0.705          0.453    0.674
+chopin-grande-valse-brillante-olga-gurevich    automatic          0.515    0.741          0.476    0.691
+chopin-minute-waltz-olga-gurevich              automatic          0.676    0.853          0.646    0.814
+chopin-prelude-a-major-elduendesuarez          automatic          0.812    0.861          0.704    0.745
+chopin-prelude-e-minor-porticodoro             automatic          0.941    0.941          0.902    0.902
+chopin-waltz-a-minor-aya-higuchi               automatic          0.575    0.770          0.540    0.739
+chopin-waltz-b-minor-olga-gurevich             automatic          0.511    0.778          0.500    0.760
+fur-elise-gao                                  automatic          0.888    0.923          0.858    0.902
+
+transkun-cuda: 50 ms: P 0.619 R 0.618 F1 0.618 | 100 ms: P 0.803 R 0.802 F1 0.803 | 0.11 s per second of audio
+bytedance-cuda: 50 ms: P 0.566 R 0.608 F1 0.586 | 100 ms: P 0.738 R 0.793 F1 0.765 | 0.10 s per second of audio
